@@ -1,0 +1,10 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+NOTES.md
+content.md
+*.php
+
+.wrangler
